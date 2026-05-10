@@ -1,0 +1,6 @@
+[submodule "libs/exercise_git_reset_and_revert"]
+	path = libs/exercise_git_reset_and_revert
+	url = https://github.com/LabRoM-Graduacao/exercise_git_reset_and_revert.git
+[submodule "libs/exercise_git_rebase"]
+	path = libs/exercise_git_rebase
+	url = https://github.com/LabRoM-Graduacao/exercise_git_rebase.git
